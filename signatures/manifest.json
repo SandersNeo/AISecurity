@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.12.1",
-  "timestamp": "2026-12-12T13:54:22.464842Z",
+  "version": "2026.12.13.1",
+  "timestamp": "2026-12-13T11:58:02.045495Z",
   "description": "SENTINEL Community Signatures - Auto-updated threat detection patterns",
   "sources": [
     "sentinel-enterprise",
@@ -34,7 +34,7 @@
     },
     "jailbreaks": {
       "path": "jailbreaks.json",
-      "sha256": "322d70766398fe3095dacde470284527309e2c182d3e809d42253f33ad12835d",
+      "sha256": "5720ceef6dfe2e1f5521a4fcf7c9d6fe97dd9421ccc30eca353cd91af5652d7f",
       "size": 5901,
       "count": 14
     }
